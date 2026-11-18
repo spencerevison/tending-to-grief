@@ -31,6 +31,7 @@
 			><a href="/offerings/retreats">Grief Retreats</a></DropdownItem
 		>
 	</Dropdown>
+	<a href="/facilitator-training" class="whitespace-nowrap">Facilitator Training</a>
 	<a href="/testimonials" class="whitespace-nowrap">Warm Words</a>
 	<a href="/about">About</a>
 	<a href="/contact">Contact</a>
