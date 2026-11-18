@@ -24,7 +24,7 @@
 	</div>
 
 	<div class="mx-auto max-w-2xl text-center">
-		<h1 class="font-title text-6xl font-bold sm:text-8xl">About</h1>
+		<h1 class="font-serif text-5xl font-semibold sm:text-7xl">About</h1>
 	</div>
 </div>
 

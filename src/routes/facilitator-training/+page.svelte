@@ -24,7 +24,6 @@
 	</div>
 
 	<div class="mx-auto max-w-2xl text-center">
-		<!-- alex brush F reads as lowercase, serif like the home hero -->
 		<h1 class="font-serif text-5xl font-semibold sm:text-7xl">Facilitator Training</h1>
 	</div>
 </div>
