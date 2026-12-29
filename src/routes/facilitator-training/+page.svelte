@@ -360,8 +360,7 @@
 
 	<h3 class="pt-4 text-3xl">Scholarships</h3>
 	<p>
-		As this will be a very small container of people, I am offering 2 scholarship opportunities for
-		this training.
+		The scholarship spots for this training are now full.
 	</p>
 
 	<h3 class="pt-4 text-3xl">Payment plan</h3>
