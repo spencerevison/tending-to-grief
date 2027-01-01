@@ -25,6 +25,20 @@
 
 	<div class="mx-auto max-w-2xl text-center">
 		<h1 class="font-serif text-5xl font-semibold sm:text-7xl">Facilitator Training</h1>
+		<div class="mx-auto mt-10 max-w-lg rounded-lg bg-chocolate-700/80 px-6 py-8">
+			<p class="text-2xl font-semibold sm:text-3xl">This training is now full</p>
+			<p class="mt-3 text-lg sm:text-xl">The next training begins in March 2027.</p>
+			<button
+				data-tf-slider="Zu865MYs"
+				data-tf-position="right"
+				data-tf-opacity="100"
+				data-tf-iframe-props="title=Facilitator Training Waitlist"
+				data-tf-transitive-search-params
+				data-tf-medium="snippet"
+				class="mt-6 inline-block rounded-md bg-chocolate-500 px-5 py-3 text-center text-base font-semibold shadow-sm hover:bg-pumpkin-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chocolate-600"
+				>Join the waitlist</button
+			>
+		</div>
 	</div>
 </div>
 
@@ -135,6 +149,8 @@
 	</p>
 
 	<h2 class="block pt-16 text-5xl">When</h2>
+	<p><strong>Next training: March 2027, dates to be announced</strong></p>
+	<p>Current training (full):</p>
 	<p>
 		<strong
 			>2 hour live teaching calls<br />Thursday evenings on Zoom<br />January 7th to March 4th<br />5:30&ndash;7:30pm PST</strong
@@ -294,7 +310,7 @@
 			to the Santa Cruz area. We will circle up and gather in person to integrate our work and
 			connect. Together we will make an earth mandala, build a fire, and share food, presence, and
 			our dreams moving forward, while speaking the names of the beloved dead who are holding us
-			close in this work. The date is TBD and will depend on group availability (likely mid March).
+			close in this work. The date is TBD and will depend on group availability.
 		</p>
 	</div>
 
@@ -348,7 +364,7 @@
 
 	<div class="mx-auto max-w-lg"><Img src={img7} class="mx-auto max-w-full rounded-lg" /></div>
 
-	<h2 class="block pt-16 text-5xl">The Investment + Registration</h2>
+	<h2 class="block pt-16 text-5xl">The Investment + Waitlist</h2>
 	<p><strong>The investment for this nine-week training is a sliding scale of $1,300&ndash;1,500.</strong></p>
 	<p>
 		This includes nine weekly live gatherings, all accompanying learning materials, a curated
@@ -360,24 +376,27 @@
 
 	<h3 class="pt-4 text-3xl">Scholarships</h3>
 	<p>
-		The scholarship spots for this training are now full.
+		The scholarship spots for the current training are now full.
 	</p>
 
 	<h3 class="pt-4 text-3xl">Payment plan</h3>
 	<p><strong>4 payments of $325&ndash;375</strong></p>
 
-	<h3 class="pt-4 text-3xl">The Intake + Registration Process</h3>
-	<p>Please fill out this form to register and I will email you.</p>
+	<h3 class="pt-4 text-3xl">Join the Waitlist</h3>
+	<p>
+		This training is now full. Fill out this form to join the waitlist for March 2027, and I will
+		email you when registration opens.
+	</p>
 	<div>
 		<button
-			data-tf-slider="mAeZ0WZR"
+			data-tf-slider="Zu865MYs"
 			data-tf-position="right"
 			data-tf-opacity="100"
-			data-tf-iframe-props="title=Facilitator Training Registration"
+			data-tf-iframe-props="title=Facilitator Training Waitlist"
 			data-tf-transitive-search-params
 			data-tf-medium="snippet"
 			class="inline-block rounded-md bg-chocolate-500 px-3.5 py-2.5 text-center text-sm font-semibold shadow-sm hover:bg-pumpkin-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chocolate-600"
-			>Register</button
+			>Join the waitlist</button
 		>
 	</div>
 
